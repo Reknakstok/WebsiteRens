@@ -1,0 +1,3 @@
+<p>
+For my Communication & Multimedia Design (CMD) program at Avans University of Applied Sciences, I focus on creative design assignments, working on innovative concepts and visual expressions. My focus is increasingly on fashion design and streetwear, as I enjoy designing based on style, identity, and self-expression. I translate ideas into distinctive concepts that bring together fashion, culture, and design.
+</p>

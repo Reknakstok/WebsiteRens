@@ -1,0 +1,3 @@
+<p>
+Voor mijn opleiding Communication & Multimedia Design (CMD) aan Avans Hogeschool richt ik me op creatieve ontwerpopdrachten, waarbij ik werk aan vernieuwende concepten en visuele uitingen. Mijn focus ligt steeds meer op fashion design en streetwear, omdat ik graag ontwerp vanuit stijl, identiteit en zelfexpressie. Ik vertaal ideeën naar onderscheidende concepten die mode, cultuur en design samenbrengen.
+</p>

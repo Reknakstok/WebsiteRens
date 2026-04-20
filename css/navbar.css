@@ -1,0 +1,28 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    background-color: white;
+    border-bottom: 2px solid #ddd;
+}
+
+.nav-left a {
+    font-size: 22px;
+    font-weight: bold;
+    color: black;
+    text-decoration: none;
+}
+
+.nav-right a {
+    font-size: 18px;
+    color: black;
+    text-decoration: none;
+    margin-left: 15px;
+    padding: 8px 16px;
+}
+
+.navbar a:hover {
+    background-color: #ddd;
+    border-radius: 5px;
+}
